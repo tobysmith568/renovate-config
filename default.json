@@ -122,11 +122,11 @@
       "matchPackageNames": ["next", "@next/font"]
     },
     {
-      "description": "TypeScript 7.0.x is skipped: it has no compiler API yet, so tooling relying on it would break.",
+      "description": "TypeScript 7 is held back until typescript-eslint and Astro's tooling declare support for it in their peer ranges.",
       "groupName": "npm: TypeScript",
       "matchManagers": ["npm", "bun"],
       "matchPackageNames": ["typescript"],
-      "allowedVersions": "!/^7\\.0\\./",
+      "allowedVersions": "<7",
       "automerge": true
     },
     {

@@ -47,12 +47,19 @@
       "automerge": true
     },
 
-    // ## Bun
+    // # Bun (packages, version files, setup-bun inputs, tool versions and Docker base images)
 
     {
-      "groupName": "npm: Bun",
-      "matchManagers": ["npm", "bun"],
-      "matchPackageNames": ["bun", "bun-types", "@types/bun"],
+      "groupName": "Bun",
+      "matchDatasources": ["npm", "docker", "github-releases"],
+      "matchPackageNames": [
+        "bun",
+        "bun-types",
+        "@types/bun",
+        "oven/bun",
+        "docker.io/oven/bun",
+        "oven-sh/bun"
+      ],
       "automerge": true
     },
 
